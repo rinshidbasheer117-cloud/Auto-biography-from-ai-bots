@@ -1,0 +1,6 @@
+{
+  "name": "AI Context & Memory Migration Hub",
+  "description": "Seamlessly migrate and format AI assistant context, memories, preferences, and instructions across ChatGPT, Claude, Grok, and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
